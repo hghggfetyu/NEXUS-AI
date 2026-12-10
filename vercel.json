@@ -1,0 +1,10 @@
+{
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/metricas", "destination": "/index.html" },
+    { "source": "/historico", "destination": "/index.html" }
+  ]
+}
