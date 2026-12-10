@@ -18,3 +18,10 @@ it('ignora armazenamento inválido ou indisponível', () => {
   expect(loadHistory({ getItem: () => '[{},{"id":"bad","date":"NaN","values":[]}]' })).toEqual([])
   expect(loadHistory({ getItem: () => { throw new Error('indisponível') } })).toEqual([])
 })
+
+it('preserva a versão usada nas análises novas e permite registros legados', () => {
+  const old = { id: 'old', date: '2026-12-10T00:00:00Z', values: [60, 2, 4, 5.5, 2500, 15] }
+  const current = { ...old, id: 'new', version: '1.1.0' as const, values: [60.1234, 2, 4, 5.5, 2500, 15] }
+  const storage = { getItem: () => JSON.stringify([current, old, { ...old, version: '9.0.0' }]) }
+  expect(loadHistory(storage)).toEqual([current, old])
+})
