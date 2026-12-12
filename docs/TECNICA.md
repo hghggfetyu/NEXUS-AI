@@ -30,3 +30,7 @@ O botão **Salvar análise** persiste o identificador, o horário e as seis entr
 `npm test` usa Vitest para comparar índice, classe, alerta e ação para os três perfis do CSV. A suíte também verifica os limites dos alertas, o empate da classe, a consistência das métricas com a matriz e o contrato de armazenamento. `npm run build` verifica os tipos e compila os arquivos estáticos para `dist`.
 
 Os dados são fictícios e o sistema tem finalidade educacional. Resultados exigem avaliação humana.
+
+## Extensão multimodelo
+
+Esta página descreve o modelo original, preservado. A arquitetura Kaggle, sua API, seus campos independentes, métricas e limitações estão em [KAGGLE.md](KAGGLE.md). A opção Kaggle exige a API local; o modelo original continua executando no navegador.

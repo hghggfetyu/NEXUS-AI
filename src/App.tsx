@@ -1,11 +1,15 @@
+import KaggleSimulator, { KaggleMetrics, KaggleHistory } from './Kaggle'
+import { models, modelManager, type ModelId } from './modelManager'
 import { lazy, Suspense, useState, type ReactNode } from 'react'
 import {
   Activity, ArrowRight, BarChart3, BookmarkPlus, ChevronRight, CircleHelp, Clock3,
   Cpu, Database, Gauge, LayoutDashboard, RotateCcw, ShieldAlert, SlidersHorizontal,
   Thermometer, Timer, Wrench, Zap,
 } from 'lucide-react'
-import { confusion, features, greenLimit, infer, metrics, scenarios, treeCount, yellowLimit } from './model'
+import { confusion, features, greenLimit, metrics, scenarios, treeCount, yellowLimit } from './model'
 import { loadHistory, storeHistory, type Analysis } from './history'
+
+const infer = modelManager.original
 
 const links = [
   { href: '/', label: 'Visão geral', icon: LayoutDashboard },
@@ -68,7 +72,7 @@ function ResultCard({ result }: { result: ReturnType<typeof infer> }) {
     </div>
     <div className="result-state"><span className="status"><i /> Alerta {alert.toLowerCase()}</span><span>Classe <strong>{classification}</strong></span></div>
     <div className="action"><CircleHelp size={17} /><div><strong>Ação recomendada</strong><p>{action}</p></div></div>
-    <p className="result-note">Dados fictícios · revisão humana obrigatória.</p>
+    <p className="result-note">Limite de classificação original: índice &gt; 50%. Os limites de alerta de 30% e 65% são separados da classificação. Dados fictícios · revisão humana obrigatória.</p>
   </section>
 }
 
@@ -169,6 +173,7 @@ function History() {
 }
 
 export default function App() {
+  const [model, setModel] = useState<ModelId>(() => new URLSearchParams(location.search).get('modelo') === 'kaggle' ? 'kaggle' : 'original')
   const path = window.location.pathname.replace(/\/$/, '') || '/'
   const current = links.find(link => link.href === path) ?? links[0]
   return <div className="shell min-h-screen">
@@ -176,14 +181,15 @@ export default function App() {
       <a href="/" className="brand"><span className="brand-icon"><Activity size={25} /></span><span>NEXUS <em>AI</em><small>MONITORAMENTO INDUSTRIAL</small></span></a>
       <nav aria-label="Navegação principal">
         <p>PAINEL</p>
-        {links.map(({ href, label, icon: Icon }) => <a href={href} key={href} aria-current={href === current.href ? 'page' : undefined}><Icon size={18} /><span>{label}</span></a>)}
+        {links.map(({ href, label, icon: Icon }) => <a href={`${href}?modelo=${model}`} key={href} aria-current={href === current.href ? 'page' : undefined}><Icon size={18} /><span>{label}</span></a>)}
       </nav>
-      <div className="sidebar-bottom"><div><Cpu size={16} /><span>Random Forest<small>{treeCount} árvores de decisão</small></span></div><small>NEXUS AI v1.0.0</small></div>
+      <div className="sidebar-bottom"><div><Cpu size={16} /><span>{models[model].name}<small>{model === 'kaggle' ? 500 : treeCount} árvores de decisão</small></span></div><small>NEXUS AI v1.0.0</small></div>
     </aside>
     <div className="workspace">
       <header className="topbar"><span><LayoutDashboard size={16} /> Painel <ChevronRight size={13} /> <strong>{current.label}</strong></span><span className="environment"><i /> Ambiente educacional</span></header>
       <main className="content">
-        {current.href === '/metricas' ? <Metrics /> : current.href === '/historico' ? <History /> : <Dashboard />}
+        <section className="panel"><label htmlFor="model-choice">Modelo ativo </label><select id="model-choice" value={model} onChange={e => { const next = e.target.value as ModelId; setModel(next); const url = new URL(location.href); url.searchParams.set('modelo', next); url.searchParams.delete('analise'); history.replaceState(null, '', url) }}>{Object.entries(models).map(([id, item]) => <option key={id} value={id}>{item.name}</option>)}</select><p>{models[model].origin} · versão {models[model].version}</p><p>{models[model].limitations} Métricas de datasets diferentes não são equivalentes.</p></section>
+        {model === 'kaggle' ? (current.href === '/metricas' ? <KaggleMetrics /> : current.href === '/historico' ? <KaggleHistory /> : <KaggleSimulator />) : (current.href === '/metricas' ? <Metrics /> : current.href === '/historico' ? <History /> : <Dashboard />)}
         <Notice />
         <footer><span>NEXUS AI 1.0.0</span><span>Detecção de anomalias industriais</span></footer>
       </main>

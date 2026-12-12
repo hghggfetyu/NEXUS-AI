@@ -1,0 +1,23 @@
+{
+    "nome": "NEXUS-AI Kaggle",
+    "versao": "1.0.0-experimental",
+    "algoritmo": "Random Forest",
+    "arvores": 500,
+    "calibracao": "Isotonic",
+    "limite_decisao": 0.13793103448275862,
+    "registros_totais": 10000,
+    "registros_treinamento": 8000,
+    "registros_teste": 2000,
+    "variaveis": [
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]",
+        "Type"
+    ],
+    "dataset": "AI4I 2020",
+    "dataset_sintetico": true,
+    "python": "3.13.18",
+    "status": "experimental"
+}
