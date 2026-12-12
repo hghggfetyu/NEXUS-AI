@@ -2,3 +2,6 @@ node_modules/
 dist/
 .vercel/
 *.local
+.venv/
+__pycache__/
+work/

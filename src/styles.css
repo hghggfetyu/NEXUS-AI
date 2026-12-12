@@ -158,3 +158,9 @@ footer { display: flex; justify-content: space-between; gap: 10px; border-top: 1
   .topbar { padding-inline: 10px; font-size: 10px; }
   .content { padding-inline: 10px; }
 }
+select, .kaggle-fields input { border: 1px solid #38516c; border-radius: 6px; background: #111f32; color: #e9f1fb; padding: 8px; max-width: 100%; }
+.kaggle-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 20px; }
+.kaggle-fields label { display: grid; gap: 8px; font-size: 13px; }
+.kaggle-probability { font: 700 40px var(--display); color: var(--cyan); margin: 20px 0; }
+fieldset { border: 0; padding: 0; min-width: 0; } button:disabled { opacity: .6; cursor: wait; } hr { border-color: var(--line); margin: 20px 0; }
+@media (max-width: 620px) { .kaggle-fields { grid-template-columns: 1fr; } }

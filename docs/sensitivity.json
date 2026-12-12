@@ -1,0 +1,362 @@
+[
+  {
+    "baseline": [
+      300,
+      310,
+      1500,
+      40,
+      100,
+      "L"
+    ],
+    "variable": "Air temperature [K]",
+    "samples": 1001,
+    "start": 295.0,
+    "end": 305.0,
+    "step": 0.009999999999990905,
+    "max_jump_percentage_points": 1.5059857361181865,
+    "distinct_probabilities": 4,
+    "unchanged_adjacent_fraction": 0.992,
+    "longest_plateau_samples": 420,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      300,
+      310,
+      1500,
+      40,
+      100,
+      "L"
+    ],
+    "variable": "Process temperature [K]",
+    "samples": 1001,
+    "start": 305.0,
+    "end": 315.0,
+    "step": 0.009999999999990905,
+    "max_jump_percentage_points": 1.8334982619065743,
+    "distinct_probabilities": 4,
+    "unchanged_adjacent_fraction": 0.997,
+    "longest_plateau_samples": 601,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      300,
+      310,
+      1500,
+      40,
+      100,
+      "L"
+    ],
+    "variable": "Rotational speed [rpm]",
+    "samples": 1801,
+    "start": 1100.0,
+    "end": 2900.0,
+    "step": 1.0,
+    "max_jump_percentage_points": 13.095238095238098,
+    "distinct_probabilities": 14,
+    "unchanged_adjacent_fraction": 0.9722222222222222,
+    "longest_plateau_samples": 294,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      300,
+      310,
+      1500,
+      40,
+      100,
+      "L"
+    ],
+    "variable": "Torque [Nm]",
+    "samples": 1601,
+    "start": 0.0,
+    "end": 80.0,
+    "step": 0.05,
+    "max_jump_percentage_points": 23.33333333333334,
+    "distinct_probabilities": 21,
+    "unchanged_adjacent_fraction": 0.965,
+    "longest_plateau_samples": 347,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      300,
+      310,
+      1500,
+      40,
+      100,
+      "L"
+    ],
+    "variable": "Tool wear [min]",
+    "samples": 1001,
+    "start": 0.0,
+    "end": 250.0,
+    "step": 0.25,
+    "max_jump_percentage_points": 6.666666666666665,
+    "distinct_probabilities": 10,
+    "unchanged_adjacent_fraction": 0.978,
+    "longest_plateau_samples": 579,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      300,
+      310,
+      1500,
+      40,
+      100,
+      "L"
+    ],
+    "variable": "Type",
+    "samples": 3,
+    "start": "L",
+    "end": "H",
+    "step": null,
+    "max_jump_percentage_points": 0.0,
+    "distinct_probabilities": 1,
+    "unchanged_adjacent_fraction": 1.0,
+    "longest_plateau_samples": 3,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      302,
+      310,
+      1400,
+      60,
+      200,
+      "M"
+    ],
+    "variable": "Air temperature [K]",
+    "samples": 1001,
+    "start": 295.0,
+    "end": 305.0,
+    "step": 0.009999999999990905,
+    "max_jump_percentage_points": 13.095238095238098,
+    "distinct_probabilities": 4,
+    "unchanged_adjacent_fraction": 0.99,
+    "longest_plateau_samples": 315,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      302,
+      310,
+      1400,
+      60,
+      200,
+      "M"
+    ],
+    "variable": "Process temperature [K]",
+    "samples": 1001,
+    "start": 305.0,
+    "end": 315.0,
+    "step": 0.009999999999990905,
+    "max_jump_percentage_points": 12.820512820512825,
+    "distinct_probabilities": 7,
+    "unchanged_adjacent_fraction": 0.989,
+    "longest_plateau_samples": 295,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      302,
+      310,
+      1400,
+      60,
+      200,
+      "M"
+    ],
+    "variable": "Rotational speed [rpm]",
+    "samples": 1801,
+    "start": 1100.0,
+    "end": 2900.0,
+    "step": 1.0,
+    "max_jump_percentage_points": 24.50980392156863,
+    "distinct_probabilities": 9,
+    "unchanged_adjacent_fraction": 0.9888888888888889,
+    "longest_plateau_samples": 792,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      302,
+      310,
+      1400,
+      60,
+      200,
+      "M"
+    ],
+    "variable": "Torque [Nm]",
+    "samples": 1601,
+    "start": 0.0,
+    "end": 80.0,
+    "step": 0.05,
+    "max_jump_percentage_points": 23.33333333333334,
+    "distinct_probabilities": 19,
+    "unchanged_adjacent_fraction": 0.98,
+    "longest_plateau_samples": 575,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      302,
+      310,
+      1400,
+      60,
+      200,
+      "M"
+    ],
+    "variable": "Tool wear [min]",
+    "samples": 1001,
+    "start": 0.0,
+    "end": 250.0,
+    "step": 0.25,
+    "max_jump_percentage_points": 23.33333333333334,
+    "distinct_probabilities": 9,
+    "unchanged_adjacent_fraction": 0.978,
+    "longest_plateau_samples": 405,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      302,
+      310,
+      1400,
+      60,
+      200,
+      "M"
+    ],
+    "variable": "Type",
+    "samples": 3,
+    "start": "L",
+    "end": "H",
+    "step": null,
+    "max_jump_percentage_points": 36.904761904761905,
+    "distinct_probabilities": 3,
+    "unchanged_adjacent_fraction": 0.0,
+    "longest_plateau_samples": 1,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      298,
+      308,
+      2000,
+      20,
+      50,
+      "H"
+    ],
+    "variable": "Air temperature [K]",
+    "samples": 1001,
+    "start": 295.0,
+    "end": 305.0,
+    "step": 0.009999999999990905,
+    "max_jump_percentage_points": 1.5717398070339246,
+    "distinct_probabilities": 6,
+    "unchanged_adjacent_fraction": 0.991,
+    "longest_plateau_samples": 305,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      298,
+      308,
+      2000,
+      20,
+      50,
+      "H"
+    ],
+    "variable": "Process temperature [K]",
+    "samples": 1001,
+    "start": 305.0,
+    "end": 315.0,
+    "step": 0.009999999999990905,
+    "max_jump_percentage_points": 0.12685533983708425,
+    "distinct_probabilities": 2,
+    "unchanged_adjacent_fraction": 0.994,
+    "longest_plateau_samples": 410,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      298,
+      308,
+      2000,
+      20,
+      50,
+      "H"
+    ],
+    "variable": "Rotational speed [rpm]",
+    "samples": 1801,
+    "start": 1100.0,
+    "end": 2900.0,
+    "step": 1.0,
+    "max_jump_percentage_points": 12.820512820512825,
+    "distinct_probabilities": 14,
+    "unchanged_adjacent_fraction": 0.9705555555555555,
+    "longest_plateau_samples": 280,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      298,
+      308,
+      2000,
+      20,
+      50,
+      "H"
+    ],
+    "variable": "Torque [Nm]",
+    "samples": 1601,
+    "start": 0.0,
+    "end": 80.0,
+    "step": 0.05,
+    "max_jump_percentage_points": 23.33333333333334,
+    "distinct_probabilities": 20,
+    "unchanged_adjacent_fraction": 0.9775,
+    "longest_plateau_samples": 573,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      298,
+      308,
+      2000,
+      20,
+      50,
+      "H"
+    ],
+    "variable": "Tool wear [min]",
+    "samples": 1001,
+    "start": 0.0,
+    "end": 250.0,
+    "step": 0.25,
+    "max_jump_percentage_points": 29.761904761904766,
+    "distinct_probabilities": 11,
+    "unchanged_adjacent_fraction": 0.984,
+    "longest_plateau_samples": 640,
+    "repeat_max_difference": 0.0
+  },
+  {
+    "baseline": [
+      298,
+      308,
+      2000,
+      20,
+      50,
+      "H"
+    ],
+    "variable": "Type",
+    "samples": 3,
+    "start": "L",
+    "end": "H",
+    "step": null,
+    "max_jump_percentage_points": 0.0,
+    "distinct_probabilities": 1,
+    "unchanged_adjacent_fraction": 1.0,
+    "longest_plateau_samples": 3,
+    "repeat_max_difference": 0.0
+  }
+]
